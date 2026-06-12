@@ -1,0 +1,29 @@
+Policy,Safety Factor,Avg Latency ms,Congestion Score
+Reactive Rolling Mean,1.0,62.4854,0.5936
+Reactive Rolling Mean,1.05,58.5785,0.5447
+Reactive Rolling Mean,1.1,55.1149,0.5014
+Reactive Rolling Mean,1.2,49.2915,0.4286
+Reactive Rolling Mean + Safety Factor,1.0,62.4854,0.5936
+Reactive Rolling Mean + Safety Factor,1.05,58.5785,0.5447
+Reactive Rolling Mean + Safety Factor,1.1,55.1149,0.5014
+Reactive Rolling Mean + Safety Factor,1.2,49.2915,0.4286
+Persistence + Safety Factor,1.0,251843048.0918,3148037.9136
+Persistence + Safety Factor,1.05,251842914.3152,3148036.2414
+Persistence + Safety Factor,1.1,251842792.7036,3148034.7213
+Persistence + Safety Factor,1.2,251842579.8931,3148032.0612
+LSTM + Safety Factor,1.0,80.0408,0.813
+LSTM + Safety Factor,1.05,75.5583,0.757
+LSTM + Safety Factor,1.1,71.5668,0.7071
+LSTM + Safety Factor,1.2,64.8124,0.6227
+CNN-LSTM + Safety Factor,1.0,41.9143,0.3364
+CNN-LSTM + Safety Factor,1.05,39.257,0.3032
+CNN-LSTM + Safety Factor,1.1,36.9293,0.2741
+CNN-LSTM + Safety Factor,1.2,33.0997,0.2262
+Proposed CNN-LSTM + Safety Factor,1.0,40.3166,0.3165
+Proposed CNN-LSTM + Safety Factor,1.05,37.7669,0.2846
+Proposed CNN-LSTM + Safety Factor,1.1,35.5382,0.2567
+Proposed CNN-LSTM + Safety Factor,1.2,31.8756,0.2109
+Oracle Ideal Allocation,1.0,15.0,0.0
+Oracle Ideal Allocation,1.05,15.0,0.0
+Oracle Ideal Allocation,1.1,15.0,0.0
+Oracle Ideal Allocation,1.2,15.0,0.0

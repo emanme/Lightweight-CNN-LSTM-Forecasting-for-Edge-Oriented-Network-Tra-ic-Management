@@ -1,0 +1,16 @@
+Final Research Summary
+==================================================
+1. Best model by RMSE: CNN-LSTM (RMSE = 5.7765)
+2. Best model by MAE: CNN-LSTM (MAE = 4.1370)
+3. Fastest model by inference time: Persistence (0.0000 ms/sample)
+4. Smallest deep learning model: Ridge Regression (0.0029 MB)
+5. Proposed vs LSTM: proposed was better by 0.0973 RMSE (Proposed=5.8050, LSTM=5.9023)
+6. Proposed vs CNN-LSTM: proposed was worse by 0.0285 RMSE
+7. Proposed vs best simple baseline: proposed was better (Proposed RMSE=5.8050, best simple RMSE=6.0706)
+8. Transformer ablation: removing Transformer improved RMSE (Legacy=5.9424, Without Transformer=5.8601)
+9. Best model recommendation for accuracy: CNN-LSTM
+10. Best model recommendation for edge deployment: Ridge Regression (smallest DL model size with competitive metrics)
+
+11. Caution: Simulation results are analytical and based on extracted traffic demand. They are not live network deployment measurements.
+
+The best RMSE was achieved by CNN-LSTM. The proposed CNN-LSTM achieved RMSE = 5.8050. Compared with LSTM, the proposed model was better by 0.0973. See ablation_interpretation.txt for legacy hybrid component effects.

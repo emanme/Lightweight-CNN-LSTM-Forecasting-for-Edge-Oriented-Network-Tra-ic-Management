@@ -1,0 +1,4 @@
+Split,Date range,Rows,Sequences,Purpose
+Train,2024-12-21 -- 2024-12-22,57481,57451,model training
+Validation,2024-12-22 -- 2024-12-23,12317,12287,early stopping / tuning
+Test,2024-12-23 -- 2024-12-23,12319,12289,final evaluation

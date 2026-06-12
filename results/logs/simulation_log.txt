@@ -1,0 +1,1 @@
+NOTE: These results are analytical simulation results based on extracted traffic demand. They are not live network deployment measurements.

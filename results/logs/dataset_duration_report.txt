@@ -1,0 +1,26 @@
+Dataset Duration Audit Report
+==================================================
+
+Primary dataset: primary
+  File: /Users/emann/Documents/FREE AGENT/Github/Emann-Research/network_prediction_research/research/data/traffic_timeseries.csv
+  First timestamp: 2024-12-21 00:26:01.100000
+  Last timestamp: 2024-12-23 21:00:02.100000
+  Unique calendar days: 3
+  Dates covered: 2024-12-21;2024-12-22;2024-12-23
+  Rows per day (mean/min/max): 27372.67 / 20110 / 41049
+  Total rows: 82118
+  Missing date gaps: none
+  Classification: real_capture
+  Repeated day pattern: False
+  PCAP files found: 0
+
+Synthetic extension: synthetic_30d_extension
+  Unique calendar days: 30
+  Classification: synthetic_extension
+  Repeated day pattern: True
+  Notes: cyclically repeated real days detected; not independent field capture
+
+Chronological split (primary):
+  Train: 2024-12-21 -- 2024-12-22 | rows=57481 | sequences=57451 | model training
+  Validation: 2024-12-22 -- 2024-12-23 | rows=12317 | sequences=12287 | early stopping / tuning
+  Test: 2024-12-23 -- 2024-12-23 | rows=12319 | sequences=12289 | final evaluation

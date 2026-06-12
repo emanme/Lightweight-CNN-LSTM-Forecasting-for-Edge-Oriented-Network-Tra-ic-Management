@@ -1,0 +1,8 @@
+Manuscript Consistency Report
+========================================
+
+PASS: No major consistency problems detected.
+PASS: no paperv2 references found.
+PASS: dataset duration claim matches timestamp audit.
+PASS: synthetic/real dataset wording is consistent.
+PASS: all references are from 2021-2026.

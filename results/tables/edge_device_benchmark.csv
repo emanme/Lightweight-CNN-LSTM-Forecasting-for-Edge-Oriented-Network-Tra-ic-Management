@@ -1,0 +1,2 @@
+Device,Model,Format,Mean ms,p95 ms,RAM MB,Size MB,Notes
+Workstation (Darwin arm64),Proposed CNN-LSTM,FP32 TFLite,0.0213,0.0218,N/A,0.0881,Development reference only; not a physical edge node

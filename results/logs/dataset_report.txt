@@ -1,0 +1,27 @@
+Dataset Audit Report
+==================================================
+Total rows: 82117
+Feature columns used: 21
+Target column: target_next_throughput_mbps
+Rows removed (invalid target): 1
+Missing values before fill: 0
+Missing values after fill: 0
+Timestamp start: 2024-12-21 00:26:01.100000
+Timestamp end: 2024-12-23 21:00:02
+Train rows: 57481
+Validation rows: 12317
+Test rows: 12319
+Train sequences: 57451
+Validation sequences: 12287
+Test sequences: 12289
+Throughput mean (Mbps): 7.8947
+Throughput median (Mbps): 4.0264
+Throughput std (Mbps): 8.5752
+Throughput min (Mbps): 0.0024
+Throughput max (Mbps): 72.031
+Near-zero throughput windows (%): 1.73
+Protocol column totals:
+  tcp_packets: 3619711.0
+  udp_packets: 6136342.0
+  icmp_packets: 3938.0
+  other_packets: 19321.0

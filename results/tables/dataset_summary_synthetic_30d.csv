@@ -1,0 +1,2 @@
+dataset,total_rows,feature_columns_used,target_column,timestamp_start,timestamp_end,source_rows,source_calendar_days,synthetic_days,noise_std,method,is_synthetic,throughput_mean_mbps,throughput_median_mbps
+synthetic_30d,821170,21,target_next_throughput_mbps,2024-12-21 00:26:01.100000,2025-01-19 21:00:02,82117,3,30,0.05,block_cyclic_day_extension,True,7.894,4.029

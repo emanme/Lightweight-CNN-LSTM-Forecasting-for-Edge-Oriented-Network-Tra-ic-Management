@@ -1,0 +1,4 @@
+Model,Mean Bias (Mbps),Underpredict %,Overpredict %,Mean Abs Error (Mbps),Mean Abs Alloc Error (Mbps),Underprovision %
+LSTM,0.2169,37.53,62.47,4.2157,4.6373,10.97
+CNN-LSTM,0.1768,37.39,62.61,4.137,4.5507,10.56
+Proposed CNN-LSTM,0.3273,36.54,63.46,4.191,4.6101,10.13

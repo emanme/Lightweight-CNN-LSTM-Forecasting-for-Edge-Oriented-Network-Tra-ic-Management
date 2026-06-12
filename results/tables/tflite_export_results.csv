@@ -1,0 +1,5 @@
+Model,Format,Size MB,Size Reduction %,RMSE,Export Status,Flex Delegate Required,Notes
+Proposed CNN-LSTM,Keras FP32,0.165,0.0,5.805,KERAS,No,Original saved model
+Proposed CNN-LSTM,TFLite FP32,0.0881,46.61,5.805,TFLite,No,FP32 TFLite
+Proposed CNN-LSTM,TFLite FP16,0.0688,58.3,5.8049,TFLite,No,FP16 TFLite
+Proposed CNN-LSTM,TFLite Dynamic,0.0624,62.18,5.8029,TFLite,No,Dynamic Quantized TFLite

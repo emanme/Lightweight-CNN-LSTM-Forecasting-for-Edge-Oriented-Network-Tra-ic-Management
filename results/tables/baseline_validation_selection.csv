@@ -1,0 +1,3 @@
+baseline,selected_parameter,validation_rmse
+Rolling Mean,window=5,13.9605
+EMA,alpha=0.1,13.9743

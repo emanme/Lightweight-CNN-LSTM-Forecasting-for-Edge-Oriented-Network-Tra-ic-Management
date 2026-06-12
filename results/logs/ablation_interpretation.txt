@@ -1,0 +1,11 @@
+Ablation Study Interpretation
+==================================================
+Lowest RMSE variant: Ablation: Without Transformer (RMSE = 5.8601)
+
+Removing CNN worsens RMSE by 0.4740 compared with the legacy hybrid.
+Removing LSTM worsens RMSE by 0.0583 compared with the legacy hybrid.
+Removing Transformer improves RMSE by 0.0823 compared with the legacy hybrid.
+
+The legacy CNN-LSTM-Transformer hybrid is NOT justified by accuracy alone on this dataset.
+
+Edge deployment recommendation: Ablation: Without Transformer offers the smallest model size among variants within 5% of the best RMSE.

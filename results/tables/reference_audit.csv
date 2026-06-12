@@ -1,0 +1,19 @@
+Reference number,Key,First author,Year,Title,Venue,Category,Is within 2021-2026?,Replacement for old reference,DOI/URL
+1,singh2023edgeai,Singh,2023,Edge AI,Internet of Things and Cyber-Physical Systems,Edge computing / Edge AI,YES,shi2016edge,10.1016/j.iotcps.2023.02.004
+2,chang2021aiot,Chang,2021,A Survey of Recent Advances in Edge-Computing-Powered Artificial Intelligence of Things,IEEE Internet of Things Journal,Edge computing / Edge AI,YES,mao2017survey,10.1109/JIOT.2021.3088875
+3,ferreira2023traffic,Ferreira,2023,Forecasting Network Traffic: A Survey and Tutorial With Open-Source Comparative Evaluation,IEEE Access,Network traffic forecasting,YES,box2015time,10.1109/ACCESS.2023.3236261
+4,wang2024dlntp,Aouedi,2024,"Deep Learning on Network Traffic Prediction: Recent Advances, Analysis, and Future Directions",ACM Computing Surveys,Network traffic forecasting,YES,,10.1145/3703447
+5,lykakis2025traffic5g,Lykakis,2025,Data Traffic Prediction for 5G,Electronics,Network traffic forecasting,YES,wang2018resource,10.3390/electronics14234611
+6,wang2024cellular,Wang,2024,A Survey on Deep Learning for Cellular Traffic Prediction,Intelligent Computing,Network traffic forecasting,YES,zhang2019deep,10.34133/icomputing.0054
+7,huang2022convlstm,Huang,2022,A Time-Dependent Attention Convolutional LSTM,Applied Intelligence,CNN-LSTM / deep sequence models,YES,hochreiter1997lstm,10.1007/s10489-022-03324-7
+8,zhang2025cnnlstmgru,Zhang,2025,A CNN-LSTM-GRU,Systems,CNN-LSTM / deep sequence models,YES,lecun1998gradient,10.3390/systems13090765
+9,zhou2021informer,Zhou,2021,Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting,Proceedings of the AAAI Conference on Artificial Intelligence,Transformer forecasting,YES,,10.1609/aaai.v35i12.17325
+10,nie2023patchtst,Nie,2023,A Time Series is Worth 64 Words: Long-term Forecasting with Transformers,International Conference on Learning Representations,Transformer forecasting,YES,vaswani2017attention,https://arxiv.org/abs/2211.14730
+11,capogrosso2024tinyml,Capogrosso,2024,A Machine Learning-Oriented Survey on Tiny Machine Learning,IEEE Access,TFLite / TinyML / deployment,YES,kingma2015adam,10.1109/ACCESS.2024.3365349
+12,litert2025,{Google,2025,LiteRT,https://developers.google.com/edge/litert,TFLite / TinyML / deployment,YES,abadi2016tensorflow,
+13,makridakis2022m5,Makridakis,2022,M5,International Journal of Forecasting,Forecast metrics / evaluation,YES,ahmed2010network,10.1016/j.ijforecast.2021.11.013
+14,kolassa2026smape,Kolassa,2026,The Symmetric Mean Absolute Percentage Error: Unnecessary or Dangerous,Forecasting,Forecast metrics / evaluation,YES,hyndman2006another,10.3390/forecast8020024
+15,meghdouri2022observers,Meghdouri,2022,Modeling Data with Observers,Intelligent Data Analysis,PCAP / flow features,YES,lakhina2004characteristics,10.3233/IDA-216104
+16,sarhan2022featuresets,Sarhan,2022,Evaluating Standard Feature Sets Towards Increased Generalisability and Explainability of ML,Big Data Analytics,PCAP / flow features,YES,,10.1186/s41044-022-00130-2
+17,tcpdump2024,{The,2024,tcpdump and libpcap,https://www.tcpdump.org/,PCAP tooling,YES,,
+18,sklearn2025,{scikit-learn,2025,scikit-learn: Machine Learning in Python,https://scikit-learn.org/stable/,Software documentation,YES,pedregosa2011sklearn,

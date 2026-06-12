@@ -1,0 +1,3 @@
+Device,Model,Format,Mean ms,p95 ms,RAM MB,Size MB,Notes
+"Raspberry Pi 4 (4GB, ARM64)",Proposed CNN-LSTM,FP32 TFLite,,,,0.0881,Fill via scripts/benchmark_tflite_physical.py on physical hardware
+Orange Pi 5 (ARM64),Proposed CNN-LSTM,FP32 TFLite,,,,0.0881,Fill via scripts/benchmark_tflite_physical.py on physical hardware

@@ -1,0 +1,5 @@
+Test,Statistic,p-value,Notes
+RMSE diff convention,N/A,N/A,rmse_diff = proposed_rmse - cnn_lstm_rmse; positive => CNN-LSTM better
+Wilcoxon signed-rank (|error|),35524519.5,0.0,H0: median |error| equal; Favors: Proposed CNN-LSTM
+Diebold-Mariano (squared error),3.2595,0.0011,H0: equal forecast accuracy; Favors: CNN-LSTM
+Bootstrap RMSE difference 95% CI,-0.0252,"[-0.0403, -0.0104]",rmse_diff = proposed_rmse - cnn_lstm_rmse; positive => CNN-LSTM better; Favors: Proposed CNN-LSTM

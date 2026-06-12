@@ -1,0 +1,4 @@
+Model,Dataset,RMSE,MAE,R2,Train Sequences,Test Sequences
+LSTM,synthetic_30d,5.0313,3.4476,0.6577,574789,123146
+CNN-LSTM,synthetic_30d,4.9302,3.4208,0.6713,574789,123146
+Proposed CNN-LSTM,synthetic_30d,5.0041,3.4156,0.6614,574789,123146
